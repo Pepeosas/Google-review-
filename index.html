@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meet U Nail Spa – Feedback</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f8f4f0, #fff);
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  margin: 15px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.emoji {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.footer {
+  margin-top: 40px;
+  font-size: 13px;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">Meet U Nail Spa</div>
+
+<h1>How was your experience?</h1>
+<p>Your feedback helps us improve and serve you better 💅</p>
+
+<!-- HAPPY -->
+<div class="card" onclick="window.location.href='YOUR_GOOGLE_REVIEW_LINK'">
+  <div class="emoji">😍</div>
+  <strong>I loved it!</strong>
+  <p>Share your experience on Google</p>
+</div>
+
+<!-- NEUTRAL -->
+<div class="card" onclick="window.location.href='YOUR_GOOGLE_FORM_LINK'">
+  <div class="emoji">😐</div>
+  <strong>It was okay</strong>
+  <p>Tell us how we can improve</p>
+</div>
+
+<!-- BAD -->
+<div class="card" onclick="window.location.href='YOUR_GOOGLE_FORM_LINK'">
+  <div class="emoji">😞</div>
+  <strong>Not satisfied</strong>
+  <p>We’d love to fix this for you</p>
+</div>
+
+<div class="footer">
+© 2026 Meet U Nail Spa
+</div>
+
+</div>
+
+</body>
+</html>
